@@ -1,0 +1,36 @@
+
+body{
+    font-family: Arial; padding: 20px;
+
+}
+label{ 
+
+display: inline-block; width: 70px; margin-top: 10px;
+
+}
+
+
+
+input{ 
+    
+width: 250px; padding: 5px; margin-top: 10px;
+
+}
+
+
+button{
+    
+margin-top: 20px; padding: 8px 15px;
+
+}
+
+
+#result{  
+    
+margin-top: 20px; padding: 10px; background: #f0f0f0;
+
+}
+
+
+
+
